@@ -4,7 +4,7 @@ kmipmcli is a command line tool to manage, control Entrust KMIP type Vault. All 
 
 Entrust KMIP vault provides secure storage in addition to all key management features described by OASIS KMIP specification.
 
-1. The kmipcli requires Entrust Cryptographic Security Platform (CSP) Vault version 10.6.1 or later.
+1. kmipcli v1.2, the latest release and the source in this repo, requires Entrust Cryptographic Security Platform (CSP) Vault (formerly KeyControl) version 10.6.1 or later. For an older CSP Vault, download an earlier release from the Releases section; since v1.1, each release's notes state the minimum version it requires.
 2. The KMIP Vault must be created by the KeyControl Vault Administrator.
 3. To manage the Vault using the kmipcli, you must be the admin for that KMIP Vault and have the API Login URL of that vault.
 4. All users authorized to access the Vault can use the kmipcli with the API Login URL.
@@ -17,7 +17,7 @@ kmipcli for Linux, for each release can be found in Releases section (https://gi
 
 The code in this repo corresponds to the latest released version of kmipcli. In general, to use kmipcli, head over to Releases section to get pre-compiled binaries. If you do plan to build, follow instructions below.
 
-1. Install Go 1.26 or later. kmipcli/Makefile expects to find go at /usr/local/go/bin/go
+1. Install Go. Building kmipcli v1.2 needed Go 1.26 or later at the time of release. kmipcli/Makefile expects to find go at /usr/local/go/bin/go
   . Check for latest stable Golang Linux version at https://go.dev/dl/
   . As root, do, wget https://go.dev/dl/go1.26.11.linux-amd64.tar.gz
   . As root, tar -C /usr/local -xzf go1.26.11.linux-amd64.tar.gz
