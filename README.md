@@ -4,7 +4,7 @@ kmipmcli is a command line tool to manage, control Entrust KMIP type Vault. All 
 
 Entrust KMIP vault provides secure storage in addition to all key management features described by OASIS KMIP specification.
 
-1. The kmipcli requires Entrust Cryptographic Security Platform Vault version 5.2 or later.
+1. The kmipcli requires Entrust Cryptographic Security Platform (CSP) Vault version 10.6.1 or later.
 2. The KMIP Vault must be created by the KeyControl Vault Administrator.
 3. To manage the Vault using the kmipcli, you must be the admin for that KMIP Vault and have the API Login URL of that vault.
 4. All users authorized to access the Vault can use the kmipcli with the API Login URL.
@@ -17,10 +17,10 @@ kmipcli for Linux, for each release can be found in Releases section (https://gi
 
 The code in this repo corresponds to the latest released version of kmipcli. In general, to use kmipcli, head over to Releases section to get pre-compiled binaries. If you do plan to build, follow instructions below.
 
-1. Install go. kmipcli/Makefile expects to find go at /usr/local/go/bin/go
+1. Install Go 1.26 or later. kmipcli/Makefile expects to find go at /usr/local/go/bin/go
   . Check for latest stable Golang Linux version at https://go.dev/dl/
-  . As root, do, wget https://go.dev/dl/go1.21.0.linux-amd64.tar.gz
-  . As root, tar -C /usr/local -xzf go1.21.0.linux-amd64.tar.gz
+  . As root, do, wget https://go.dev/dl/go1.26.11.linux-amd64.tar.gz
+  . As root, tar -C /usr/local -xzf go1.26.11.linux-amd64.tar.gz
   . Go should be installed at, /usr/local/go/bin/go. To find go binary, adjust PATH as, export PATH=$PATH:/usr/local/go/bin
 
 2. cd to kmipcli/
@@ -94,13 +94,13 @@ Other Available Commands:
   
   ```get-ad-group```                    Search Active Directory group
   
-  ```get-ad-setting```                  Get AD Setting details
+  ```get-ad-settings```                 Get AD Setting details
   
   ```get-ad-user```                     Search Active Directory users
   
   ```get-audit-message-template```      Given a message id, get corresponding audit message template
   
-  ```get-audit-setting```               Get audit settings
+  ```get-audit-settings```              Get audit settings
   
   ```get-client-cert```                 Get Kmip Client Certificate details
   
@@ -120,9 +120,9 @@ Other Available Commands:
   
   ```get-policy```                      Get Policy details
   
-  ```get-tenant-info```                 Get Kmip Tenant Info
+  ```get-vault-info```                  Get Kmip Vault Info
   
-  ```get-tenant-settings```             Get Kmip Tenant settings
+  ```get-vault-settings```              Get Kmip Vault settings
   
   ```list-ad-settings```                List all AD settings
   
@@ -146,15 +146,17 @@ Other Available Commands:
   
   ```login```                           Login to Kmip Tenant Portal
   
+  ```logout```                          Logout and invalidate the current session
+  
   ```rekey-kmip-kek```                  Rekey KMIP objects with new KEK
   
   ```renew```                           Renew Access Token
   
   ```set-policy-version```              Set a specific version of Policy to current
   
-  ```update-ad-setting```               Update Active Directory Setting
+  ```update-ad-settings```              Update Active Directory Settings
   
-  ```update-audit-setting```            Update audit settings
+  ```update-audit-settings```           Update audit settings
   
   ```update-kmip-object```              Update Kmip Object
   
@@ -164,8 +166,8 @@ Other Available Commands:
   
   ```update-policy```                   Update a given Kmip Policy
   
-  ```update-tenant-auth-method-to-ad``` Update Tenant Auth Method To AD
+  ```update-vault-auth-method-to-ad```  Update Vault Auth Method To AD
   
-  ```update-tenant-settings```          Update Kmip Tenant settings
+  ```update-Vault-settings```           Update Kmip Vault settings
   
-  ```version```                         Version of Entrust KMIP tenant portal cli
+  ```version```                         Version of Entrust Cryptographic Security Platform KMIP Vault cli

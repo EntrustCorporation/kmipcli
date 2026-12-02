@@ -28,7 +28,7 @@ var versionCmd = &cobra.Command{
 	Use:   "version",
 	Short: "Version of Entrust Cryptographic Security Platform KMIP Vault cli",
 	Run: func(cmd *cobra.Command, args []string) {
-		fmt.Println("1.1")
+		fmt.Println("1.2")
 	},
 }
 

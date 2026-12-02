@@ -104,8 +104,8 @@ func init() {
     ConfigureHSMKEK.Flags().IntP("revision", "R", 0,
                                  "KEK Setting Revision number")
 
-    ConfigureHSMKEK.Flags().StringP("hsm_type", "s", "NCIPHER",
-                                    "HSM Type configured on the system. Allowed values: NCIPHER, LUNA")
+    ConfigureHSMKEK.Flags().StringP("hsm_type", "s", "nShield",
+                                    "HSM Type configured on the system. Allowed values: NCIPHER, LUNA, nShield")
     ConfigureHSMKEK.Flags().StringP("rootkey_label", "l", "KMIPKEK",
                                     "KEK Rootkey Label")
     // mark mandatory fields as required
